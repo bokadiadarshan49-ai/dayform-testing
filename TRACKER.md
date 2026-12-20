@@ -28,9 +28,15 @@ Every Android build is signed with the same key, held by Expo. Signing certifica
 |---|---|
 | Google Play testing tracks | $25 developer fee |
 | Apple TestFlight / App Store | $99 per year Apple Developer Program |
-| Diawi | Free tier is limited to 20 MB; the APK is 135 MB |
+| Diawi | Free tier is limited to about 50 MB; the APK is 135 MB |
 | APK mirror sites (APKPure, Uptodown and similar) | Copies we can't update or take down, and a risk of modified files. Not used for safety. |
 | Appetize | Free tier allows 3-minute sessions, too short to test |
+| BetaList | Every submission is paid, and it needs a website on its own domain |
+| Amazon Appstore | Closed to Android phone apps since August 2025 |
+| Huawei AppGallery | Needs ID and bank-card copies, and Huawei phones lack the Google services Dayform uses |
+| F-Droid | Lists open-source apps only |
+| DeployGate, TestApp.io and similar | Free tiers do what Firebase App Distribution already does here |
+| Samsung Galaxy Store, Indus Appstore | Free, but they're full store listings with review; kept for a later, steadier build |
 
 ## Feedback tracking
 
