@@ -22,7 +22,7 @@ Use **one** of these. They all install the same app, signed with the same key.
 
 1. **GitHub Releases** (no account needed): open [the latest release](https://github.com/bokadiadarshan49-ai/dayform-testing/releases/latest) on your phone and download `dayform-build-2.apk` under *Assets*.
 2. **Expo install page** (no account needed): https://expo.dev/accounts/darshan-bokadia/projects/dayform/builds/5409ebed-dfb9-4f6e-ae81-7925c674aeb1
-3. **Firebase App Tester** (invitation only): if you got a Dayform invitation link or email, open it on your Android phone and sign in with Google. You'll be told about new builds and can install them from the App Tester app.
+3. **Firebase App Tester** (Google account needed; you get told about every new build): open the [Dayform tester invite](https://appdistribution.firebase.dev/i/e2ff204bbb1156bc) on your Android phone, sign in with Google and accept. Firebase then walks you through installing its *App Tester* app, where you download Dayform. Joining shares your Google email with the Dayform developer only; it isn't shown publicly. You can leave any time from the App Tester app.
 
 Then:
 
