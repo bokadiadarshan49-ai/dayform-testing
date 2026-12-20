@@ -1,0 +1,39 @@
+name: Food data problem
+description: A food is missing, or its calories, nutrients or serving size look wrong.
+title: "[Food] "
+labels: ["food-data", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dayform's foods come from the Indian Nutrient Databank (INDB 2024), USDA FoodData Central and Open Food Facts (barcodes). Tell us what's wrong and we'll check it against these sources.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's the problem?
+      options:
+        - The food is missing
+        - Calories or nutrients look wrong
+        - Serving size or units look wrong
+        - Search shows the wrong food first
+        - Barcode not found or wrong product
+    validations:
+      required: true
+  - type: input
+    id: food
+    attributes:
+      label: Food name (as you searched it)
+      placeholder: e.g. pav bhaji, masala dosa, Amul taaza milk
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What the app shows, and what you think is right. For packed food, the numbers on the label help a lot (a photo of the nutrition label is great).
+    validations:
+      required: true
+  - type: input
+    id: barcode
+    attributes:
+      label: Barcode number (packed food only)

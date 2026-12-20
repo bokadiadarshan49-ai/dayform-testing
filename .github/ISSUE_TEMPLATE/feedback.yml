@@ -1,0 +1,62 @@
+name: Feedback or idea
+description: Something is confusing, missing or could be better.
+title: "[Feedback] "
+labels: ["feedback", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Dayform! **This issue will be public**, so please keep personal details out of it.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Sign-up and sign-in
+        - Today screen and goals
+        - Food logging and search
+        - Indian foods
+        - Diet plan
+        - Workouts
+        - Activity and GPS
+        - Weight, measurements and sleep
+        - Settings, sync and export
+        - Whole app
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What was confusing, slow or missing? What would you change?
+    validations:
+      required: true
+  - type: textarea
+    id: liked
+    attributes:
+      label: What worked well? (optional)
+  - type: dropdown
+    id: ease
+    attributes:
+      label: How easy was this part to use?
+      options:
+        - 5 — very easy
+        - 4
+        - 3
+        - 2
+        - 1 — very hard
+  - type: dropdown
+    id: daily
+    attributes:
+      label: Would you use Dayform every day?
+      options:
+        - "Yes"
+        - Maybe
+        - "No"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Phone
+      options:
+        - Android
+        - iPhone

@@ -1,0 +1,80 @@
+name: Bug report
+description: Something in Dayform is broken, crashes or shows something wrong.
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Dayform! **This issue will be public.** Don't include your email, phone number, exact location or health details you want to keep private. Crop or blur screenshots first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you see? If the app closed by itself, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      description: What you tapped, in order. Mention the test-plan step if there is one (for example C3).
+      placeholder: |
+        1. Open Nutrition
+        2. Tap Add food
+        3. Search "dal"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: How did you install Dayform?
+      options:
+        - Android — APK from GitHub Releases
+        - Android — Expo install page
+        - Android — Firebase App Tester
+        - iPhone — Expo Go
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build
+      description: The build you installed (see the release or invitation).
+      options:
+        - Build 2 (20 Dec 2026)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and system version
+      placeholder: e.g. Samsung Galaxy A54, Android 15 / iPhone 13, iOS 18
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only once so far
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording (optional)
+      description: Drag files here. Hide personal details first.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed my email, phone number, location and any health details I want to keep private.
+          required: true

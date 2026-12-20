@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security or privacy problem privately
+    url: https://github.com/bokadiadarshan49-ai/dayform-testing/security/advisories/new
+    about: Please don't post security problems as public issues.
+  - name: Privacy note for testers
+    url: https://github.com/bokadiadarshan49-ai/dayform-testing/blob/main/PRIVACY.md
+    about: What Dayform stores during the test, and how to delete it.
