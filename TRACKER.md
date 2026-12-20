@@ -20,7 +20,7 @@ Every Android build is signed with the same key, held by Expo. Signing certifica
 | GitHub Releases | Android APK download | [Releases](https://github.com/bokadiadarshan49-ai/dayform-testing/releases) | Anyone with the link, no account | ✅ Live since 20 Dec |
 | Expo install page | Android APK download | [Build 2 page](https://expo.dev/accounts/darshan-bokadia/projects/dayform/builds/5409ebed-dfb9-4f6e-ae81-7925c674aeb1) | Anyone with the link, no account | ✅ Live since 20 Dec |
 | Expo Go (EAS Update, branch `preview`) | iPhone app inside Expo Go | Expo Go → Projects → dayform → preview | Invited members of the Expo organization only | ✅ Live since 20 Dec |
-| Firebase App Distribution | Android APK through the App Tester app, with update emails | Invitation email | Invited testers only (by email) | ⏳ Being set up |
+| Firebase App Distribution | Android APK through the App Tester app, with update emails | Invitation email | Invited testers only (invite link or email from the project owner) | ✅ Live since 20 Dec (release 0.1.0 (2)) |
 
 ## Not used, and why
 
@@ -43,6 +43,6 @@ Every Android build is signed with the same key, held by Expo. Signing certifica
 
 Tester names and emails are **not** kept in this public repo. The live lists are:
 
-- Android (invited): Firebase console → App Distribution → Testers & Groups
+- Android (invited): Firebase console → project *Dayform testing* → App Distribution → Testers & Groups (group *Dayform testers*)
 - iPhone: Expo → organization `darshan-bokadia` → Members
 - Anyone can download the Android APK from Releases or the Expo page without signing up, so those installs aren't counted.
